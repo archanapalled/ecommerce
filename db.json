@@ -1,0 +1,192 @@
+{
+  "users": [
+    {
+      "name": "arch",
+      "email": "arch@gmail.com",
+      "mobile": "8978675634",
+      "password": "12345",
+      "id": "Kgp2smKILNQ"
+    },
+    {
+      "name": "Acchu",
+      "email": "acchu@gmail.com",
+      "mobile": "7890987656",
+      "password": "arch",
+      "id": "eGGAXnZdXZI"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "product_name": "Nothing 4a pro",
+      "product_price": 20000,
+      "product_category": "Electronics",
+      "product_image": "https://m.media-amazon.com/images/I/81wZGJM0zEL._AC_UY327_FMwebp_QL65_.jpg",
+      "product_description": "Phone (4a) Pro Cell Phone 2026 New, Unlocked Android 16 Smartphone, Triple-Lens Camera, AI Photo Edits, 6.83  144Hz AMOLED Display, 5080mAh Battery, Dual-SIM Gly",
+      "product_ratings": 4.5
+    },
+    {
+      "id": "2",
+      "product_name": "MaoGoLan Giant Teddy Bear",
+      "product_price": 40000,
+      "product_category": "Doll",
+      "product_image": "https://m.media-amazon.com/images/I/71CuLqgZReL._AC_UL480_FMwebp_QL65_.jpg",
+      "product_description": "MaoGoLan Giant Teddy Bear 4 Feet,Adorable and Cuddly Big Bear Stuffed Animal 47, Classic Teddy Bear Plush Gift Decoration for Baby Shower,Party,Birthday,Valentines Day,Tan",
+      "product_ratings": 4.8
+    },
+    {
+      "id": "3",
+      "product_name": "Cake Fudge",
+      "product_price": 75000,
+      "product_category": "Ice-Cream",
+      "product_image": "https://i.ytimg.com/vi/ijAVMG6s83s/hq2.jpg?sqp=-oaymwEoCOADEOgC8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBZKEswDw==&rs=AOn4CLAPw_dLgpBXqxHqAueJ-geggyJDKg",
+      "product_description": "Rich, creamy, and irresistibly fudgy Made with the finest ingredients A sweet treat for every celebration"
+    },
+    {
+      "id": "4",
+      "product_name": "Fossil",
+      "product_price": 4000,
+      "product_category": "Dairy",
+      "product_image": "https://m.media-amazon.com/images/I/71kbRVr8YfL._AC_SX679_.jpg",
+      "product_description": "This watch will be the good quality and most pepoles are likes"
+    },
+    {
+      "id": "5",
+      "product_name": "Jumka",
+      "product_price": 4000,
+      "product_category": "Fashion",
+      "product_image": "https://m.media-amazon.com/images/I/617+dprh8cL._AC_UL480_FMwebp_QL65_.jpg",
+      "product_description": "Jumka is a very famous in the earth and it will be very sutable for sarees and kurtha's",
+      "product_ratings": 4.5
+    }
+  ],
+  "orders": [
+    {
+      "customer_id": "5gjClgBq7yk",
+      "customer_name": "Nehru M",
+      "customer_email": "nehruraja9485@gmail.com",
+      "customer_mobile": "09482947529",
+      "customer_address": "2nd cross Srinivas Nagar pattegarpalya bengaluru\nBalaji Presidency",
+      "product_id": "2",
+      "product_name": "Oppo K13 Turbo",
+      "product_quantity": 1,
+      "total": 40000,
+      "order_date": "17/7/2026",
+      "product_image": "https://m.media-amazon.com/images/I/41Uc0VP3KxL._AC_UF1000,1000_QL80_.jpg",
+      "id": "We2ou8m-uhk"
+    },
+    {
+      "customer_id": "5gjClgBq7yk",
+      "customer_name": "Nehru M",
+      "customer_email": "nehruraja9485@gmail.com",
+      "customer_mobile": "09482947529",
+      "customer_address": "2nd cross Srinivas Nagar pattegarpalya bengaluru\nBalaji Presidency",
+      "product_id": "2",
+      "product_name": "Oppo K13 Turbo",
+      "product_quantity": 2,
+      "total": 80000,
+      "order_date": "17/7/2026",
+      "product_image": "https://m.media-amazon.com/images/I/41Uc0VP3KxL._AC_UF1000,1000_QL80_.jpg",
+      "id": "iJanRGU_iZE"
+    },
+    {
+      "customer_id": "Kgp2smKILNQ",
+      "customer_name": "Archana Palled",
+      "customer_email": "archanapalled00@gmail.com",
+      "customer_mobile": "9876543456",
+      "customer_address": "Shree annadaneshwara Nagar,near annapurneshwari complex,SA college road kodikoppa Naregal",
+      "product_id": "1",
+      "product_name": "Nothing 4a pro",
+      "product_quantity": 1,
+      "total": 20000,
+      "order_date": "7/17/2026",
+      "product_image": "https://m.media-amazon.com/images/I/81wZGJM0zEL._AC_UY327_FMwebp_QL65_.jpg",
+      "id": "EeAT0TeYQfU"
+    },
+    {
+      "customer_id": "eGGAXnZdXZI",
+      "customer_name": "Acchu",
+      "customer_email": "acchu@gmail.com",
+      "customer_mobile": "7809876566",
+      "customer_address": "BTM Layout Bangalore",
+      "product_id": "1",
+      "product_name": "Nothing 4a pro",
+      "product_quantity": 1,
+      "total": 20000,
+      "order_date": "7/20/2026",
+      "product_image": "https://m.media-amazon.com/images/I/81wZGJM0zEL._AC_UY327_FMwebp_QL65_.jpg",
+      "id": "TiQegys7Lvk"
+    },
+    {
+      "customer_id": "eGGAXnZdXZI",
+      "customer_name": "Archana Palled",
+      "customer_email": "archanapalled00@gmail.com",
+      "customer_mobile": "9898787983",
+      "customer_address": "Shree annadaneshwara Nagar,near annapurneshwari complex,SA college road kodikoppa Naregal",
+      "product_id": "1",
+      "product_name": "Nothing 4a pro",
+      "product_quantity": 1,
+      "total": 20000,
+      "order_date": "7/20/2026",
+      "product_image": "https://m.media-amazon.com/images/I/81wZGJM0zEL._AC_UY327_FMwebp_QL65_.jpg",
+      "id": "9gsoz_lidfw"
+    },
+    {
+      "customer_id": "eGGAXnZdXZI",
+      "customer_name": "Archana Palled",
+      "customer_email": "archana@gmail.com",
+      "customer_mobile": "9876544229",
+      "customer_address": "Shree annadaneshwara Nagar,near annapurneshwari complex,SA college road kodikoppa Naregal",
+      "product_id": "3",
+      "product_name": "Cake Fudge",
+      "product_quantity": 1,
+      "total": 75000,
+      "order_date": "7/20/2026",
+      "product_image": "https://i.ytimg.com/vi/ijAVMG6s83s/hq2.jpg?sqp=-oaymwEoCOADEOgC8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBZKEswDw==&rs=AOn4CLAPw_dLgpBXqxHqAueJ-geggyJDKg",
+      "id": "jmEfSWqy2r0"
+    },
+    {
+      "customer_id": "eGGAXnZdXZI",
+      "customer_name": "Archana Palled",
+      "customer_email": "archanapalled00@gmail.com",
+      "customer_mobile": "8989786754",
+      "customer_address": "Shree annadaneshwara Nagar,near annapurneshwari complex,SA college road kodikoppa Naregal",
+      "product_id": "4",
+      "product_name": "Fossil",
+      "product_quantity": 1,
+      "total": 4000,
+      "order_date": "7/20/2026",
+      "product_image": "https://m.media-amazon.com/images/I/71kbRVr8YfL._AC_SX679_.jpg",
+      "id": "C1ARi0rfxlg"
+    },
+    {
+      "customer_id": "eGGAXnZdXZI",
+      "customer_name": "Archana Palled",
+      "customer_email": "archanapalled00@gmail.com",
+      "customer_mobile": "6767549809",
+      "customer_address": "Shree annadaneshwara Nagar,near annapurneshwari complex,SA college road kodikoppa Naregal",
+      "product_id": "5",
+      "product_name": "Jumka",
+      "product_quantity": 1,
+      "total": 4000,
+      "order_date": "7/20/2026",
+      "product_image": "https://m.media-amazon.com/images/I/617+dprh8cL._AC_UL480_FMwebp_QL65_.jpg",
+      "id": "ysZn00SxcI8"
+    },
+    {
+      "customer_id": "eGGAXnZdXZI",
+      "customer_name": "Archana Palled",
+      "customer_email": "archanapalled00@gmail.com",
+      "customer_mobile": "9876098856",
+      "customer_address": "Shree annadaneshwara Nagar,near annapurneshwari complex,SA college road kodikoppa Naregal",
+      "product_id": "5",
+      "product_name": "Jumka",
+      "product_quantity": 4,
+      "total": 16000,
+      "order_date": "7/20/2026",
+      "product_image": "https://m.media-amazon.com/images/I/617+dprh8cL._AC_UL480_FMwebp_QL65_.jpg",
+      "id": "X77aLZh91u0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
